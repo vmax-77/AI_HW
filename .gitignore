@@ -28,13 +28,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Данные (но оставляем исходный файл)
-data/*.csv
-!data/cars_train.csv  # ИСКЛЮЧЕНИЕ: оставляем исходные данные
-data/processed_*
-data/*.pkl
-data/*.pickle
-
 # Streamlit
 .streamlit/
 *.log
